@@ -9,3 +9,12 @@ coverage/
 /backups/
 *.zip
 docs/*.csv
+
+# Documentos internos mantidos fora do Git
+/docs/
+/_reversa_sdd/
+/_reversa_forward/
+/.reversa/documentation/
+/.reversa/revisao-*/
+/.reversa/local-evidence/
+/README.md
